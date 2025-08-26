@@ -1,0 +1,43 @@
+body {
+    background: rgba(128, 128, 128, 0.57);
+    margin: 0;
+}
+header {
+    background: white;
+    padding: 10px;
+}
+header h1 {
+    margin: 0;
+}
+.post {
+    background: white;
+}
+.post img {
+    width: 100%;
+}
+.post h2 {
+    margin-bottom: -20px;
+}
+.post h2, .post p {
+    padding: 10px;
+}
+.comment {
+    position:relative;
+    top: -10px;
+}
+.date {
+    color: #999;
+    font-size: 14px;
+    float: right;
+    margin-right: 10px;
+    position:relative;
+    top: -10px;
+
+}
+.container {
+    width: 600px;
+    margin: auto;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+}
